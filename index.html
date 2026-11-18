@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+        name="description"
+        content="Sign in to RajabSphere and reconnect with your community."
+    >
+    <title>Sign in | RajabSphere</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="login-layout">
+        <section class="brand-panel" aria-labelledby="brand-heading">
+            <a class="brand-logo" href="index.html" aria-label="RajabSphere">
+                <img
+                    src="assets/images/rajabsphere-logo.jpg"
+                    alt="RajabSphere — Connect. Share. Discover."
+                >
+            </a>
+
+            <div class="brand-copy">
+                <p class="eyebrow">YOUR PEOPLE, IN ONE PLACE</p>
+                <h1 id="brand-heading">Good to see you again.</h1>
+                <p class="brand-description">
+                    Catch up with your circle, share what matters, and discover
+                    something new every day.
+                </p>
+            </div>
+
+            <ul class="community-highlights" aria-label="What you can do on RajabSphere">
+                <li><span aria-hidden="true">01</span> Stay close to your community</li>
+                <li><span aria-hidden="true">02</span> Share moments and ideas</li>
+                <li><span aria-hidden="true">03</span> Find people who inspire you</li>
+            </ul>
+
+            <p class="brand-footer">A little more connected, every day.</p>
+        </section>
+
+        <section class="form-panel" aria-labelledby="welcome-heading">
+            <div class="login-content">
+                <header class="form-heading">
+                    <p class="eyebrow">WELCOME BACK</p>
+                    <h2 id="welcome-heading">Sign in to your account</h2>
+                    <p>Enter your details to continue to RajabSphere.</p>
+                </header>
+
+                <!-- This frontend demo does not send or store sign-in details. -->
+                <form class="login-form" aria-label="Sign-in form">
+                    <div class="form-field">
+                        <label for="email">Email address</label>
+                        <input
+                            id="email"
+                            name="email"
+                            type="email"
+                            placeholder="you@example.com"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-field">
+                        <div class="field-heading">
+                            <label for="password">Password</label>
+                            <a class="text-link" href="#password-help">Forgot password?</a>
+                        </div>
+                        <input
+                            id="password"
+                            name="password"
+                            type="password"
+                            placeholder="Enter your password"
+                            autocomplete="current-password"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-options">
+                        <label class="remember-option" for="remember-me">
+                            <input id="remember-me" name="remember-me" type="checkbox">
+                            <span>Remember me</span>
+                        </label>
+                    </div>
+
+                    <button class="sign-in-button" type="button">
+                        Sign in
+                        <span aria-hidden="true">→</span>
+                    </button>
+                </form>
+
+                <p class="create-account">
+                    New to RajabSphere?
+                    <a class="text-link" href="signup.html">Create an account</a>
+                </p>
+
+                <p class="demo-note" id="password-help">
+                    Sign-in and password recovery are visual demonstrations only.
+                </p>
+            </div>
+
+            <footer class="form-footer">
+                <span>RajabSphere</span>
+                <span>Connect. Share. Discover.</span>
+            </footer>
+        </section>
+    </main>
+</body>
+</html>

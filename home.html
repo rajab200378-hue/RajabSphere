@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+        name="description"
+        content="Catch up with your community on RajabSphere."
+    >
+    <title>Home | RajabSphere</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="home-page">
+    <header class="home-header">
+        <div class="home-header__inner">
+            <a class="home-brand" href="home.html" aria-label="RajabSphere home">
+                <img
+                    src="assets/images/rajabsphere-logo.jpg"
+                    alt="RajabSphere — Connect. Share. Discover."
+                >
+            </a>
+
+            <div class="home-search" role="search">
+                <label class="visually-hidden" for="site-search">Search RajabSphere</label>
+                <span class="search-symbol" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                        <circle cx="10.8" cy="10.8" r="6.8"></circle>
+                        <path d="m16 16 4.5 4.5"></path>
+                    </svg>
+                </span>
+                <input
+                    id="site-search"
+                    type="search"
+                    placeholder="Search RajabSphere"
+                >
+            </div>
+
+            <nav class="top-nav" aria-label="Main navigation">
+                <a class="top-nav-link is-current" href="#feed" aria-label="Home" aria-current="page" title="Home">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="m3 10 9-7 9 7"></path><path d="M5 9.5V21h14V9.5"></path><path d="M9 21v-7h6v7"></path>
+                    </svg>
+                    <span>Home</span>
+                </a>
+                <a class="top-nav-link" href="#contacts" aria-label="Friends" title="Friends">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="9" cy="8" r="3"></circle><path d="M3.5 20a5.5 5.5 0 0 1 11 0"></path><path d="M16 5.5a3 3 0 0 1 0 5.8"></path><path d="M16.5 14a5 5 0 0 1 4 4.9"></path>
+                    </svg>
+                    <span>Friends</span>
+                </a>
+                <a class="top-nav-link" href="#stories" aria-label="Reels" title="Reels">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="3" y="4" width="18" height="16" rx="3"></rect><path d="m10 9 5 3-5 3z"></path><path d="m7 4 3 4M14 4l3 4"></path>
+                    </svg>
+                    <span>Reels</span>
+                </a>
+                <a class="top-nav-link" href="#suggestions" aria-label="Marketplace" title="Marketplace">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M4 9h16l-1 11H5L4 9Z"></path><path d="M8 9V6a4 4 0 0 1 8 0v3"></path>
+                    </svg>
+                    <span>Marketplace</span>
+                </a>
+                <a class="top-nav-link" href="#suggestions" aria-label="Groups" title="Groups">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="9" cy="8" r="3"></circle><circle cx="17" cy="9" r="2.5"></circle><path d="M3.5 20a5.5 5.5 0 0 1 11 0"></path><path d="M15 15a4.5 4.5 0 0 1 5.5 4"></path>
+                    </svg>
+                    <span>Groups</span>
+                </a>
+                <a class="top-nav-link" href="#feed" aria-label="Gaming" title="Gaming">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M6.5 8h11a4 4 0 0 1 3.8 5.2l-1.1 3.6a2.5 2.5 0 0 1-4.1 1.1L13.5 16h-3l-2.6 1.9a2.5 2.5 0 0 1-4.1-1.1l-1.1-3.6A4 4 0 0 1 6.5 8Z"></path><path d="M7 11v4M5 13h4M16 12h.01M18 14h.01"></path>
+                    </svg>
+                    <span>Gaming</span>
+                </a>
+            </nav>
+
+            <nav class="home-actions" aria-label="Account navigation">
+                <a class="header-icon-link" href="#contacts" aria-label="Messenger" title="Messenger">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 11.5a8.4 8.4 0 0 1-8.8 8.4 9.5 9.5 0 0 1-3.7-.8L3 21l1.7-4.5a8 8 0 0 1-1.5-4.8 8.4 8.4 0 0 1 8.8-8.2 8.4 8.4 0 0 1 9 8Z"></path><path d="m8 13 3-3 2 2 3-3"></path>
+                    </svg>
+                </a>
+                <a class="header-icon-link notification-link" href="#feed" aria-label="Notifications" title="Notifications">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"></path><path d="M10 21h4"></path>
+                    </svg>
+                    <span class="notification-dot" aria-hidden="true"></span>
+                </a>
+                <details class="profile-menu">
+                    <summary aria-label="Profile menu">
+                        <span class="avatar avatar--header" aria-hidden="true">RA</span>
+                        <svg class="profile-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="m5 7 5 5 5-5"></path>
+                        </svg>
+                    </summary>
+                    <div class="profile-menu__panel">
+                        <a class="profile-menu__identity" href="index.html">
+                            <span class="avatar avatar--header" aria-hidden="true">RA</span>
+                            <span><strong>Rajab Ahmed</strong><small>View your profile</small></span>
+                        </a>
+                        <a href="index.html">Log in</a>
+                        <a href="signup.html">Sign up</a>
+                    </div>
+                </details>
+            </nav>
+        </div>
+    </header>
+
+    <main class="home-layout">
+        <aside class="home-sidebar left-sidebar" aria-label="Main sidebar">
+            <section class="sidebar-card sidebar-card--profile">
+                <a class="mini-profile" href="index.html">
+                    <span class="avatar avatar--large" aria-hidden="true">RA</span>
+                    <span class="profile-details">
+                        <strong>Rajab Ahmed</strong>
+                        <small>View profile</small>
+                    </span>
+                </a>
+            </section>
+
+            <nav class="sidebar-card sidebar-card--nav" aria-label="Sidebar shortcuts">
+                <h2 class="sidebar-title">Shortcuts</h2>
+                <ul class="side-nav">
+                    <li>
+                        <a href="#contacts">
+                            <span class="nav-symbol" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="9" cy="8" r="3"></circle>
+                                    <path d="M3.5 20a5.5 5.5 0 0 1 11 0"></path>
+                                    <path d="M16 5.5a3 3 0 0 1 0 5.8"></path>
+                                    <path d="M16.5 14a5 5 0 0 1 4 4.9"></path>
+                                </svg>
+                            </span>
+                            <span>Friends</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#stories">
+                            <span class="nav-symbol" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path>
+                                </svg>
+                            </span>
+                            <span>Memories</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#feed">
+                            <span class="nav-symbol" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M6 4h12a2 2 0 0 1 2 2v15l-8-4-8 4V6a2 2 0 0 1 2-2Z"></path><path d="M9 8h6"></path>
+                                </svg>
+                            </span>
+                            <span>Saved</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#suggestions">
+                            <span class="nav-symbol" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="9" cy="8" r="3"></circle><circle cx="17" cy="9" r="2.5"></circle><path d="M3.5 20a5.5 5.5 0 0 1 11 0"></path><path d="M15 15a4.5 4.5 0 0 1 5.5 4"></path>
+                                </svg>
+                            </span>
+                            <span>Groups</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#stories">
+                            <span class="nav-symbol" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="3" y="4" width="18" height="16" rx="3"></rect><path d="m10 9 5 3-5 3z"></path><path d="m7 4 3 4M14 4l3 4"></path>
+                                </svg>
+                            </span>
+                            <span>Reels</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#suggestions">
+                            <span class="nav-symbol" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M4 9h16l-1 11H5L4 9Z"></path><path d="M8 9V6a4 4 0 0 1 8 0v3"></path>
+                                </svg>
+                            </span>
+                            <span>Marketplace</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#suggestions">
+                            <span class="nav-symbol" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="4" y="5" width="16" height="16" rx="2"></rect><path d="M8 3v4M16 3v4M4 10h16"></path><path d="m9 15 2 2 4-4"></path>
+                                </svg>
+                            </span>
+                            <span>Events</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#feed">
+                            <span class="nav-symbol" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M6.5 8h11a4 4 0 0 1 3.8 5.2l-1.1 3.6a2.5 2.5 0 0 1-4.1 1.1L13.5 16h-3l-2.6 1.9a2.5 2.5 0 0 1-4.1-1.1l-1.1-3.6A4 4 0 0 1 6.5 8Z"></path><path d="M7 11v4M5 13h4M16 12h.01M18 14h.01"></path>
+                                </svg>
+                            </span>
+                            <span>Gaming</span>
+                        </a>
+                    </li>
+                    <li>
+                        <details class="sidebar-more">
+                            <summary>
+                                <span class="nav-symbol" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <circle cx="5" cy="12" r="1.7"></circle><circle cx="12" cy="12" r="1.7"></circle><circle cx="19" cy="12" r="1.7"></circle>
+                                    </svg>
+                                </span>
+                                <span>See More</span>
+                                <svg class="more-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 7 5 5 5-5"></path></svg>
+                            </summary>
+                            <ul class="side-nav side-nav--extra">
+                                <li>
+                                    <a href="#feed">
+                                        <span class="nav-symbol" aria-hidden="true">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                                <path d="M4 5h16v14H4z"></path>
+                                                <path d="M8 9h8M8 13h5"></path>
+                                            </svg>
+                                        </span>
+                                        <span>Pages</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#suggestions">
+                                        <span class="nav-symbol" aria-hidden="true">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                                <path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z"></path>
+                                            </svg>
+                                        </span>
+                                        <span>Fundraisers</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </details>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <section class="feed-column" id="feed" aria-label="News feed">
+            <header class="feed-heading">
+                <p class="eyebrow">YOUR SPHERE</p>
+                <h1>Your community, in the moment.</h1>
+                <p>Catch up with people and ideas you care about.</p>
+            </header>
+
+            <section class="sidebar-card stories-panel" id="stories" aria-labelledby="stories-title">
+                <div class="section-heading">
+                    <h2 id="stories-title">Stories</h2>
+                    <a href="#stories">View all</a>
+                </div>
+
+                <div class="stories-list">
+                    <article class="story-card story-card--create">
+                        <span class="story-avatar story-avatar--plus" aria-hidden="true">+</span>
+                        <span class="story-name">Add to your story</span>
+                    </article>
+                    <article class="story-card story-card--photo">
+                        <img
+                            class="story-cover"
+                            src="assets/images/social/story-community.jpg"
+                            alt="Friends sharing ideas around a table"
+                            loading="lazy"
+                        >
+                        <span class="story-avatar" aria-hidden="true">
+                            <img src="assets/images/social/avatar-nadia.jpg" alt="">
+                        </span>
+                        <span class="story-name">Nadia</span>
+                    </article>
+                    <article class="story-card story-card--photo">
+                        <img
+                            class="story-cover"
+                            src="assets/images/social/story-mountains.jpg"
+                            alt="Snow-covered mountains beneath a pastel sky"
+                            loading="lazy"
+                        >
+                        <span class="story-avatar" aria-hidden="true">
+                            <img src="assets/images/social/avatar-amir.jpg" alt="">
+                        </span>
+                        <span class="story-name">Amir</span>
+                    </article>
+                    <article class="story-card story-card--photo">
+                        <img
+                            class="story-cover"
+                            src="assets/images/social/story-city.jpg"
+                            alt="City lights at dusk below a mountain range"
+                            loading="lazy"
+                        >
+                        <span class="story-avatar" aria-hidden="true">
+                            <img src="assets/images/social/avatar-leila.jpg" alt="">
+                        </span>
+                        <span class="story-name">Leila</span>
+                    </article>
+                    <article class="story-card story-card--photo">
+                        <img
+                            class="story-cover"
+                            src="assets/images/social/story-waterfront.jpg"
+                            alt="A quiet waterfront neighborhood"
+                            loading="lazy"
+                        >
+                        <span class="story-avatar" aria-hidden="true">
+                            <img src="assets/images/social/avatar-jonah.jpg" alt="">
+                        </span>
+                        <span class="story-name">Jonah</span>
+                    </article>
+                </div>
+            </section>
+
+            <section class="sidebar-card composer-card" aria-labelledby="composer-title">
+                <h2 class="sidebar-title" id="composer-title">Create a post</h2>
+                <div class="composer-row">
+                    <span class="avatar" aria-hidden="true">RA</span>
+                    <label class="visually-hidden" for="post-text">Write a post</label>
+                    <input
+                        id="post-text"
+                        type="text"
+                        placeholder="What's on your mind, Rajab?"
+                    >
+                </div>
+                <div class="composer-footer">
+                    <button class="composer-tool" type="button">
+                        <span aria-hidden="true">▧</span>
+                        Photo / video
+                    </button>
+                    <button class="composer-submit" type="button">Post</button>
+                </div>
+            </section>
+
+            <article class="sidebar-card post-card">
+                <header class="post-header">
+                    <span class="avatar avatar--photo" aria-hidden="true">
+                        <img src="assets/images/social/avatar-nadia.jpg" alt="">
+                    </span>
+                    <div class="post-author">
+                        <h2>Nadia Malik</h2>
+                        <p>2 hours ago · <span aria-label="Public">◎</span></p>
+                    </div>
+                    <button class="more-button" type="button" aria-label="More post options">···</button>
+                </header>
+                <p class="post-copy">
+                    Found a cozy lunch spot that turns fresh vegetables into
+                    something special. Saving this one for the next catch-up
+                    with friends.
+                </p>
+                <figure class="post-media">
+                    <img
+                        src="assets/images/social/post-lunch.jpg"
+                        alt="A colorful bowl of fresh vegetables and grains"
+                        loading="lazy"
+                    >
+                </figure>
+                <div class="post-summary">
+                    <span><span aria-hidden="true">♥</span> 24 likes</span>
+                    <span>8 comments</span>
+                </div>
+                <div class="post-actions" aria-label="Post actions">
+                    <button type="button">
+                        <span aria-hidden="true">♡</span>
+                        Like
+                    </button>
+                    <button type="button">
+                        <span aria-hidden="true">◯</span>
+                        Comment
+                    </button>
+                    <button type="button">
+                        <span aria-hidden="true">↗</span>
+                        Share
+                    </button>
+                </div>
+            </article>
+
+            <article class="sidebar-card post-card">
+                <header class="post-header">
+                    <span class="avatar avatar--photo" aria-hidden="true">
+                        <img src="assets/images/social/avatar-amir.jpg" alt="">
+                    </span>
+                    <div class="post-author">
+                        <h2>Amir Khan</h2>
+                        <p>Yesterday · <span aria-label="Public">◎</span></p>
+                    </div>
+                    <button class="more-button" type="button" aria-label="More post options">···</button>
+                </header>
+                <p class="post-copy">
+                    The community garden is finally in bloom. Big thanks to
+                    everyone who helped plant it this spring. Drop by if you’re
+                    in the neighborhood.
+                </p>
+                <figure class="post-media">
+                    <img
+                        src="assets/images/social/post-garden.jpg"
+                        alt="Colorful tulips blooming in a community garden"
+                        loading="lazy"
+                    >
+                </figure>
+                <div class="post-summary">
+                    <span><span aria-hidden="true">♥</span> 41 likes</span>
+                    <span>12 comments</span>
+                </div>
+                <div class="post-actions" aria-label="Post actions">
+                    <button type="button">
+                        <span aria-hidden="true">♡</span>
+                        Like
+                    </button>
+                    <button type="button">
+                        <span aria-hidden="true">◯</span>
+                        Comment
+                    </button>
+                    <button type="button">
+                        <span aria-hidden="true">↗</span>
+                        Share
+                    </button>
+                </div>
+            </article>
+        </section>
+
+        <aside class="home-sidebar right-sidebar" aria-label="Your community">
+            <section class="sidebar-card" id="contacts" aria-labelledby="contacts-title">
+                <div class="section-heading">
+                    <h2 id="contacts-title">Contacts</h2>
+                    <span class="online-count">4 online</span>
+                </div>
+                <ul class="people-list">
+                    <li>
+                        <span class="avatar avatar--photo avatar--online" aria-hidden="true">
+                            <img src="assets/images/social/avatar-nadia.jpg" alt="">
+                        </span>
+                        <span>Nadia Malik</span>
+                    </li>
+                    <li>
+                        <span class="avatar avatar--photo avatar--online" aria-hidden="true">
+                            <img src="assets/images/social/avatar-amir.jpg" alt="">
+                        </span>
+                        <span>Amir Khan</span>
+                    </li>
+                    <li>
+                        <span class="avatar avatar--photo avatar--online" aria-hidden="true">
+                            <img src="assets/images/social/avatar-leila.jpg" alt="">
+                        </span>
+                        <span>Leila Saleh</span>
+                    </li>
+                    <li>
+                        <span class="avatar avatar--photo avatar--online" aria-hidden="true">
+                            <img src="assets/images/social/avatar-jonah.jpg" alt="">
+                        </span>
+                        <span>Jonah Miller</span>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="sidebar-card" id="suggestions" aria-labelledby="suggestions-title">
+                <div class="section-heading">
+                    <h2 id="suggestions-title">People you may know</h2>
+                </div>
+                <ul class="suggestion-list">
+                    <li class="suggestion">
+                        <span class="avatar avatar--photo" aria-hidden="true">
+                            <img src="assets/images/social/avatar-samira.jpg" alt="">
+                        </span>
+                        <span class="suggestion-details">
+                            <strong>Samira Rahman</strong>
+                            <small>2 mutual friends</small>
+                        </span>
+                        <button type="button" aria-label="Add Samira Rahman">+</button>
+                    </li>
+                    <li class="suggestion">
+                        <span class="avatar avatar--photo" aria-hidden="true">
+                            <img src="assets/images/social/avatar-david.jpg" alt="">
+                        </span>
+                        <span class="suggestion-details">
+                            <strong>David Tan</strong>
+                            <small>3 mutual friends</small>
+                        </span>
+                        <button type="button" aria-label="Add David Tan">+</button>
+                    </li>
+                    <li class="suggestion">
+                        <span class="avatar avatar--photo" aria-hidden="true">
+                            <img src="assets/images/social/avatar-elena.jpg" alt="">
+                        </span>
+                        <span class="suggestion-details">
+                            <strong>Elena Flores</strong>
+                            <small>1 mutual friend</small>
+                        </span>
+                        <button type="button" aria-label="Add Elena Flores">+</button>
+                    </li>
+                </ul>
+                <a class="suggestion-more" href="signup.html">Explore more people</a>
+            </section>
+        </aside>
+    </main>
+    <footer class="home-photo-credit">
+        <p>Sample photography from <a href="https://www.pexels.com/license/">Pexels</a>.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+        name="description"
+        content="Create your RajabSphere account and connect with your community."
+    >
+    <title>Create account | RajabSphere</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="login-layout signup-layout">
+        <section class="brand-panel" aria-labelledby="brand-heading">
+            <a class="brand-logo" href="index.html" aria-label="RajabSphere home">
+                <img
+                    src="assets/images/rajabsphere-logo.jpg"
+                    alt="RajabSphere — Connect. Share. Discover."
+                >
+            </a>
+
+            <div class="brand-copy">
+                <p class="eyebrow">FIND YOUR PEOPLE</p>
+                <h1 id="brand-heading">Make room for more connection.</h1>
+                <p class="brand-description">
+                    Join the conversation, share what matters, and discover
+                    communities that feel like yours.
+                </p>
+            </div>
+
+            <ul class="community-highlights" aria-label="What you can do on RajabSphere">
+                <li><span aria-hidden="true">01</span> Stay close to your community</li>
+                <li><span aria-hidden="true">02</span> Share moments and ideas</li>
+                <li><span aria-hidden="true">03</span> Find people who inspire you</li>
+            </ul>
+
+            <p class="brand-footer">Connect. Share. Discover.</p>
+        </section>
+
+        <section class="form-panel" aria-labelledby="welcome-heading">
+            <div class="signup-content">
+                <header class="form-heading">
+                    <p class="eyebrow">JOIN RAJABSPHERE</p>
+                    <h2 id="welcome-heading">Create your account</h2>
+                    <p>It only takes a moment to get started.</p>
+                </header>
+
+                <!-- This frontend demo does not send or store sign-up details. -->
+                <form class="signup-form" aria-label="Sign-up form">
+                    <div class="field-pair">
+                        <div class="form-field">
+                            <label for="first-name">First name</label>
+                            <input
+                                id="first-name"
+                                name="first-name"
+                                type="text"
+                                placeholder="First name"
+                                autocomplete="given-name"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-field">
+                            <label for="last-name">Last name</label>
+                            <input
+                                id="last-name"
+                                name="last-name"
+                                type="text"
+                                placeholder="Last name"
+                                autocomplete="family-name"
+                                required
+                            >
+                        </div>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="email">Email address</label>
+                        <input
+                            id="email"
+                            name="email"
+                            type="email"
+                            placeholder="you@example.com"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-field">
+                        <label for="password">Password</label>
+                        <input
+                            id="password"
+                            name="password"
+                            type="password"
+                            placeholder="Create a password"
+                            autocomplete="new-password"
+                            required
+                        >
+                    </div>
+
+                    <div class="field-pair">
+                        <div class="form-field">
+                            <label for="date-of-birth">Date of birth</label>
+                            <input
+                                id="date-of-birth"
+                                name="date-of-birth"
+                                type="date"
+                                autocomplete="bday"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-field">
+                            <label for="gender">Gender</label>
+                            <select id="gender" name="gender" required>
+                                <option value="" selected disabled>Choose one</option>
+                                <option value="woman">Woman</option>
+                                <option value="man">Man</option>
+                                <option value="non-binary">Non-binary</option>
+                                <option value="prefer-not-to-say">Prefer not to say</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button class="sign-in-button" type="button">
+                        Create account
+                        <span aria-hidden="true">→</span>
+                    </button>
+                </form>
+
+                <p class="create-account">
+                    Already have an account?
+                    <a class="text-link" href="index.html">Sign in</a>
+                </p>
+
+                <p class="signup-note">
+                    Account creation is a visual demonstration only.
+                </p>
+            </div>
+
+            <footer class="form-footer">
+                <span>RajabSphere</span>
+                <span>Connect. Share. Discover.</span>
+            </footer>
+        </section>
+    </main>
+</body>
+</html>
