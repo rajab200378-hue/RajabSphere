@@ -21,7 +21,9 @@
             </a>
 
             <div class="home-search" role="search">
-                <label class="visually-hidden" for="site-search">Search RajabSphere</label>
+                <label class="visually-hidden" for="site-search">
+                    Search posts by author or content
+                </label>
                 <span class="search-symbol" aria-hidden="true">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
                         <circle cx="10.8" cy="10.8" r="6.8"></circle>
@@ -31,7 +33,8 @@
                 <input
                     id="site-search"
                     type="search"
-                    placeholder="Search RajabSphere"
+                    placeholder="Search posts"
+                    aria-controls="post-feed"
                 >
             </div>
 
@@ -80,26 +83,78 @@
                         <path d="M21 11.5a8.4 8.4 0 0 1-8.8 8.4 9.5 9.5 0 0 1-3.7-.8L3 21l1.7-4.5a8 8 0 0 1-1.5-4.8 8.4 8.4 0 0 1 8.8-8.2 8.4 8.4 0 0 1 9 8Z"></path><path d="m8 13 3-3 2 2 3-3"></path>
                     </svg>
                 </a>
-                <a class="header-icon-link notification-link" href="#feed" aria-label="Notifications" title="Notifications">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"></path><path d="M10 21h4"></path>
-                    </svg>
-                    <span class="notification-dot" aria-hidden="true"></span>
-                </a>
+                <div class="notifications-menu">
+                    <button
+                        class="header-icon-link notification-toggle"
+                        id="notifications-toggle"
+                        type="button"
+                        aria-label="Notifications"
+                        aria-expanded="false"
+                        aria-controls="notifications-panel"
+                        title="Notifications"
+                    >
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"></path><path d="M10 21h4"></path>
+                        </svg>
+                        <span
+                            class="notification-count"
+                            id="notification-count"
+                            aria-hidden="true"
+                            hidden
+                        ></span>
+                    </button>
+                    <section
+                        class="notifications-panel"
+                        id="notifications-panel"
+                        aria-labelledby="notifications-title"
+                        hidden
+                    >
+                        <header class="notifications-panel__header">
+                            <h2 id="notifications-title">Notifications</h2>
+                            <button
+                                class="notifications-mark-all"
+                                id="mark-all-notifications-read"
+                                type="button"
+                                disabled
+                            >
+                                Mark all as read
+                            </button>
+                        </header>
+                        <ul
+                            class="notifications-list"
+                            id="notifications-list"
+                            aria-live="polite"
+                        ></ul>
+                        <p
+                            class="notifications-empty"
+                            id="notifications-empty"
+                            role="status"
+                        >
+                            No notifications yet.
+                        </p>
+                    </section>
+                </div>
                 <details class="profile-menu">
                     <summary aria-label="Profile menu">
-                        <span class="avatar avatar--header" aria-hidden="true">RA</span>
+                        <span class="avatar avatar--header" data-demo-user-initials aria-hidden="true">
+                            <span data-demo-user-initials-text>RA</span>
+                            <img data-demo-user-avatar alt="" hidden>
+                        </span>
                         <svg class="profile-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <path d="m5 7 5 5 5-5"></path>
                         </svg>
                     </summary>
                     <div class="profile-menu__panel">
-                        <a class="profile-menu__identity" href="index.html">
-                            <span class="avatar avatar--header" aria-hidden="true">RA</span>
-                            <span><strong>Rajab Ahmed</strong><small>View your profile</small></span>
+                        <a class="profile-menu__identity" href="profile.html">
+                            <span class="avatar avatar--header" data-demo-user-initials aria-hidden="true">
+                                <span data-demo-user-initials-text>RA</span>
+                                <img data-demo-user-avatar alt="" hidden>
+                            </span>
+                            <span><strong data-demo-user-name>Rajab Ahmed</strong><small>View your profile</small></span>
                         </a>
                         <a href="index.html">Log in</a>
                         <a href="signup.html">Sign up</a>
+                        <a href="index.html?loggedOut=1" data-demo-logout>Log out</a>
                     </div>
                 </details>
             </nav>
@@ -109,10 +164,13 @@
     <main class="home-layout">
         <aside class="home-sidebar left-sidebar" aria-label="Main sidebar">
             <section class="sidebar-card sidebar-card--profile">
-                <a class="mini-profile" href="index.html">
-                    <span class="avatar avatar--large" aria-hidden="true">RA</span>
+                <a class="mini-profile" href="profile.html">
+                    <span class="avatar avatar--large" data-demo-user-initials aria-hidden="true">
+                        <span data-demo-user-initials-text>RA</span>
+                        <img data-demo-user-avatar alt="" hidden>
+                    </span>
                     <span class="profile-details">
-                        <strong>Rajab Ahmed</strong>
+                        <strong data-demo-user-name>Rajab Ahmed</strong>
                         <small>View profile</small>
                     </span>
                 </a>
@@ -145,7 +203,7 @@
                         </a>
                     </li>
                     <li>
-                        <a href="#feed">
+                        <a href="#saved-posts">
                             <span class="nav-symbol" aria-hidden="true">
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                                     <path d="M6 4h12a2 2 0 0 1 2 2v15l-8-4-8 4V6a2 2 0 0 1 2-2Z"></path><path d="M9 8h6"></path>
@@ -249,6 +307,7 @@
                 <p class="eyebrow">YOUR SPHERE</p>
                 <h1>Your community, in the moment.</h1>
                 <p>Catch up with people and ideas you care about.</p>
+                <p class="home-auth-status" role="status" aria-live="polite" hidden></p>
             </header>
 
             <section class="sidebar-card stories-panel" id="stories" aria-labelledby="stories-title">
@@ -313,111 +372,144 @@
                 </div>
             </section>
 
-            <section class="sidebar-card composer-card" aria-labelledby="composer-title">
+            <section
+                class="sidebar-card composer-card"
+                id="media-dropzone"
+                aria-labelledby="composer-title"
+            >
                 <h2 class="sidebar-title" id="composer-title">Create a post</h2>
-                <div class="composer-row">
-                    <span class="avatar" aria-hidden="true">RA</span>
-                    <label class="visually-hidden" for="post-text">Write a post</label>
+                <form class="post-composer" id="post-composer" novalidate>
+                    <div class="composer-row">
+                        <span class="avatar" data-demo-user-initials aria-hidden="true">
+                            <span data-demo-user-initials-text>RA</span>
+                            <img data-demo-user-avatar alt="" hidden>
+                        </span>
+                        <label class="visually-hidden" for="post-text">Write a post</label>
+                        <textarea
+                            id="post-text"
+                            placeholder="What's on your mind, Rajab?"
+                            rows="2"
+                            aria-describedby="post-status media-drop-hint"
+                        ></textarea>
+                    </div>
+                    <p class="media-drop-hint" id="media-drop-hint">
+                        Attach supported photos or videos, or drop files here. Files are previewed locally only.
+                    </p>
                     <input
-                        id="post-text"
-                        type="text"
-                        placeholder="What's on your mind, Rajab?"
+                        class="visually-hidden"
+                        id="post-media-input"
+                        type="file"
+                        accept=".jpg,.jpeg,.png,.webp,.mp4,.webm,image/jpeg,image/png,image/webp,video/mp4,video/webm"
+                        multiple
+                        aria-label="Choose photos or videos"
                     >
-                </div>
-                <div class="composer-footer">
-                    <button class="composer-tool" type="button">
-                        <span aria-hidden="true">▧</span>
-                        Photo / video
-                    </button>
-                    <button class="composer-submit" type="button">Post</button>
-                </div>
+                    <div
+                        class="media-previews"
+                        id="media-previews"
+                        role="group"
+                        aria-label="Selected media"
+                        aria-live="polite"
+                    ></div>
+                    <p class="post-composer-status" id="post-status" role="status" aria-live="polite"></p>
+                    <div class="composer-footer">
+                        <button
+                            class="composer-tool"
+                            id="choose-post-media"
+                            type="button"
+                            aria-controls="post-media-input"
+                        >
+                            <span aria-hidden="true">▧</span>
+                            Photo / video
+                        </button>
+                        <div class="post-audience-control">
+                            <label for="post-audience">Audience</label>
+                            <select
+                                class="post-audience-select"
+                                id="post-audience"
+                                aria-describedby="post-audience-help"
+                            >
+                                <option value="public">Public</option>
+                                <option value="friends">Friends</option>
+                                <option value="only-me">Only Me</option>
+                            </select>
+                            <small id="post-audience-help">
+                                Friends posts are author-only in this demo.
+                            </small>
+                        </div>
+                        <button class="composer-submit" type="submit">Post</button>
+                    </div>
+                </form>
             </section>
 
-            <article class="sidebar-card post-card">
-                <header class="post-header">
-                    <span class="avatar avatar--photo" aria-hidden="true">
-                        <img src="assets/images/social/avatar-nadia.jpg" alt="">
-                    </span>
-                    <div class="post-author">
-                        <h2>Nadia Malik</h2>
-                        <p>2 hours ago · <span aria-label="Public">◎</span></p>
-                    </div>
-                    <button class="more-button" type="button" aria-label="More post options">···</button>
-                </header>
-                <p class="post-copy">
-                    Found a cozy lunch spot that turns fresh vegetables into
-                    something special. Saving this one for the next catch-up
-                    with friends.
-                </p>
-                <figure class="post-media">
-                    <img
-                        src="assets/images/social/post-lunch.jpg"
-                        alt="A colorful bowl of fresh vegetables and grains"
-                        loading="lazy"
+            <section class="sidebar-card feed-controls" aria-labelledby="feed-controls-title">
+                <div class="feed-controls__heading">
+                    <h2 class="sidebar-title" id="feed-controls-title">Feed controls</h2>
+                    <button
+                        class="feed-controls__clear"
+                        id="clear-feed-controls"
+                        type="button"
+                        aria-label="Clear feed sorting, filters, and search"
                     >
-                </figure>
-                <div class="post-summary">
-                    <span><span aria-hidden="true">♥</span> 24 likes</span>
-                    <span>8 comments</span>
-                </div>
-                <div class="post-actions" aria-label="Post actions">
-                    <button type="button">
-                        <span aria-hidden="true">♡</span>
-                        Like
-                    </button>
-                    <button type="button">
-                        <span aria-hidden="true">◯</span>
-                        Comment
-                    </button>
-                    <button type="button">
-                        <span aria-hidden="true">↗</span>
-                        Share
+                        Clear filters
                     </button>
                 </div>
-            </article>
+                <div class="feed-controls__fields">
+                    <div class="feed-control">
+                        <label for="feed-sort">Sort by</label>
+                        <select id="feed-sort">
+                            <option value="latest">Latest</option>
+                            <option value="oldest">Oldest</option>
+                            <option value="popular">Most Popular</option>
+                        </select>
+                    </div>
+                    <div class="feed-control">
+                        <label for="feed-filter">Post type</label>
+                        <select id="feed-filter">
+                            <option value="all">All Posts</option>
+                            <option value="text">Text Posts</option>
+                            <option value="media">Media Posts</option>
+                        </select>
+                    </div>
+                </div>
+                <p
+                    class="feed-controls__status"
+                    id="feed-controls-status"
+                    role="status"
+                    aria-live="polite"
+                ></p>
+            </section>
 
-            <article class="sidebar-card post-card">
-                <header class="post-header">
-                    <span class="avatar avatar--photo" aria-hidden="true">
-                        <img src="assets/images/social/avatar-amir.jpg" alt="">
-                    </span>
-                    <div class="post-author">
-                        <h2>Amir Khan</h2>
-                        <p>Yesterday · <span aria-label="Public">◎</span></p>
-                    </div>
-                    <button class="more-button" type="button" aria-label="More post options">···</button>
-                </header>
-                <p class="post-copy">
-                    The community garden is finally in bloom. Big thanks to
-                    everyone who helped plant it this spring. Drop by if you’re
-                    in the neighborhood.
+            <section
+                class="post-feed"
+                id="post-feed"
+                aria-label="Posts"
+                aria-busy="true"
+            >
+                <p class="sidebar-card post-feed-state" role="status">
+                    Loading posts...
                 </p>
-                <figure class="post-media">
-                    <img
-                        src="assets/images/social/post-garden.jpg"
-                        alt="Colorful tulips blooming in a community garden"
-                        loading="lazy"
-                    >
-                </figure>
-                <div class="post-summary">
-                    <span><span aria-hidden="true">♥</span> 41 likes</span>
-                    <span>12 comments</span>
+            </section>
+
+            <section
+                class="saved-posts"
+                id="saved-posts"
+                aria-labelledby="saved-posts-title"
+            >
+                <header class="saved-posts__heading">
+                    <h2 id="saved-posts-title" tabindex="-1">Saved posts</h2>
+                    <p>Only you can see the posts you save.</p>
+                </header>
+                <div
+                    class="post-feed"
+                    id="saved-posts-feed"
+                    aria-label="Saved posts"
+                    aria-busy="true"
+                >
+                    <p class="sidebar-card post-feed-state" role="status">
+                        Loading saved posts...
+                    </p>
                 </div>
-                <div class="post-actions" aria-label="Post actions">
-                    <button type="button">
-                        <span aria-hidden="true">♡</span>
-                        Like
-                    </button>
-                    <button type="button">
-                        <span aria-hidden="true">◯</span>
-                        Comment
-                    </button>
-                    <button type="button">
-                        <span aria-hidden="true">↗</span>
-                        Share
-                    </button>
-                </div>
-            </article>
+            </section>
         </section>
 
         <aside class="home-sidebar right-sidebar" aria-label="Your community">
@@ -497,5 +589,9 @@
     <footer class="home-photo-credit">
         <p>Sample photography from <a href="https://www.pexels.com/license/">Pexels</a>.</p>
     </footer>
+    <script src="js/profile-store.js" defer></script>
+    <script src="js/auth.js" defer></script>
+    <script src="js/post-store.js" defer></script>
+    <script src="js/posts.js" defer></script>
 </body>
 </html>

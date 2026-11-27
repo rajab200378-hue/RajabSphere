@@ -9,6 +9,7 @@
     >
     <title>Sign in | RajabSphere</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/auth.js" defer></script>
 </head>
 <body>
     <main class="login-layout">
@@ -46,8 +47,8 @@
                     <p>Enter your details to continue to RajabSphere.</p>
                 </header>
 
-                <!-- This frontend demo does not send or store sign-in details. -->
-                <form class="login-form" aria-label="Sign-in form">
+                <!-- Demo only: the raw password is not persisted; account data is tab-scoped. -->
+                <form class="login-form" aria-label="Sign-in form" novalidate>
                     <div class="form-field">
                         <label for="email">Email address</label>
                         <input
@@ -82,7 +83,7 @@
                         </label>
                     </div>
 
-                    <button class="sign-in-button" type="button">
+                    <button class="sign-in-button" type="submit">
                         Sign in
                         <span aria-hidden="true">→</span>
                     </button>
@@ -93,8 +94,9 @@
                     <a class="text-link" href="signup.html">Create an account</a>
                 </p>
 
-                <p class="demo-note" id="password-help">
-                    Sign-in and password recovery are visual demonstrations only.
+                <p class="demo-note" id="password-help" role="status" aria-live="polite">
+                    Demo only—not secure authentication. Do not use real credentials;
+                    account data stays in this tab and sessions expire after 30 minutes.
                 </p>
             </div>
 

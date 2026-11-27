@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+        name="description"
+        content="View your RajabSphere profile, posts, and profile information."
+    >
+    <title>Profile | RajabSphere</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="home-page profile-page">
+    <header class="home-header">
+        <div class="profile-header__inner">
+            <a class="home-brand" href="home.html" aria-label="RajabSphere home">
+                <img
+                    src="assets/images/rajabsphere-logo.jpg"
+                    alt="RajabSphere — Connect. Share. Discover."
+                >
+            </a>
+            <nav class="profile-header-nav" aria-label="Main navigation">
+                <a class="top-nav-link" href="home.html">Home</a>
+                <a
+                    class="top-nav-link is-current"
+                    href="profile.html"
+                    aria-current="page"
+                >
+                    Profile
+                </a>
+            </nav>
+            <nav class="home-actions" aria-label="Account navigation">
+                <a
+                    class="header-icon-link profile-home-link"
+                    href="home.html#post-feed"
+                    aria-label="Open home feed"
+                    title="Home feed"
+                >
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="m3 10 9-7 9 7"></path><path d="M5 9.5V21h14V9.5"></path><path d="M9 21v-7h6v7"></path>
+                    </svg>
+                </a>
+                <details class="profile-menu">
+                    <summary aria-label="Profile menu">
+                        <span class="avatar avatar--header" data-demo-user-initials aria-hidden="true">RA</span>
+                        <svg class="profile-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="m5 7 5 5 5-5"></path>
+                        </svg>
+                    </summary>
+                    <div class="profile-menu__panel">
+                        <a class="profile-menu__identity" href="profile.html">
+                            <span class="avatar avatar--header" data-demo-user-initials aria-hidden="true">RA</span>
+                            <span><strong data-demo-user-name>Rajab Ahmed</strong><small>View your profile</small></span>
+                        </a>
+                        <a href="home.html">Home feed</a>
+                        <a href="index.html?loggedOut=1" data-demo-logout>Log out</a>
+                    </div>
+                </details>
+            </nav>
+        </div>
+    </header>
+
+    <main class="profile-layout" id="profile-top">
+        <p class="home-auth-status profile-status" role="status" aria-live="polite" hidden></p>
+        <section class="profile-hero sidebar-card" aria-labelledby="profile-name">
+            <div class="profile-cover">
+                <img
+                    id="profile-cover-image"
+                    src="assets/images/social/story-waterfront.jpg"
+                    alt=""
+                    fetchpriority="high"
+                >
+            </div>
+            <div class="profile-identity">
+                <div
+                    class="profile-avatar"
+                    role="img"
+                    aria-label="Profile picture placeholder"
+                    data-demo-user-initials
+                >
+                    <span data-demo-user-initials-text>RA</span>
+                    <img data-demo-user-avatar alt="" hidden>
+                </div>
+                <div class="profile-heading">
+                    <h1 id="profile-name" data-demo-user-name>Rajab Ahmed</h1>
+                    <p><span id="profile-post-count">0</span> posts</p>
+                </div>
+                <div class="profile-actions">
+                    <a class="profile-action profile-action--primary" href="home.html#post-composer">
+                        Create a post
+                    </a>
+                    <button
+                        class="profile-action"
+                        id="edit-profile-button"
+                        type="button"
+                        aria-describedby="profile-edit-status"
+                    >
+                        Edit Profile
+                    </button>
+                </div>
+            </div>
+            <p class="profile-bio" id="profile-bio">
+                Sharing stories, ideas, and little moments with my community.
+            </p>
+            <p class="profile-action-status" id="profile-edit-status" role="status" aria-live="polite"></p>
+            <nav class="profile-tabs" aria-label="Profile sections">
+                <a href="#profile-posts" aria-current="page">Posts</a>
+                <a href="#profile-about">About</a>
+                <a href="#profile-friends">Friends</a>
+                <a href="#profile-photos">Photos</a>
+            </nav>
+        </section>
+
+        <dialog
+            class="profile-edit-dialog"
+            id="profile-edit-dialog"
+            aria-labelledby="profile-edit-title"
+        >
+            <form class="profile-edit-form" id="profile-edit-form" novalidate>
+                <header class="profile-edit-dialog__header">
+                    <div>
+                        <p class="profile-edit-eyebrow">YOUR PROFILE</p>
+                        <h2 id="profile-edit-title">Edit Profile</h2>
+                    </div>
+                    <button
+                        class="profile-edit-close"
+                        type="button"
+                        id="close-profile-editor"
+                        aria-label="Close profile editor"
+                    >
+                        ×
+                    </button>
+                </header>
+                <p
+                    class="profile-edit-feedback"
+                    id="profile-edit-feedback"
+                    role="status"
+                    aria-live="polite"
+                ></p>
+                <div class="profile-edit-fields">
+                    <div class="profile-edit-field profile-edit-field--wide">
+                        <label for="profile-edit-name">Name</label>
+                        <input
+                            id="profile-edit-name"
+                            name="name"
+                            type="text"
+                            maxlength="80"
+                            autocomplete="name"
+                            required
+                            aria-describedby="profile-edit-name-error"
+                        >
+                        <span
+                            class="field-error"
+                            id="profile-edit-name-error"
+                            aria-live="polite"
+                            hidden
+                        ></span>
+                    </div>
+                    <div class="profile-edit-field profile-edit-field--wide">
+                        <label for="profile-edit-bio">Bio</label>
+                        <textarea
+                            id="profile-edit-bio"
+                            name="bio"
+                            rows="3"
+                            maxlength="160"
+                            aria-describedby="profile-edit-bio-error"
+                        ></textarea>
+                        <span
+                            class="field-error"
+                            id="profile-edit-bio-error"
+                            aria-live="polite"
+                            hidden
+                        ></span>
+                    </div>
+                    <div class="profile-edit-field">
+                        <label for="profile-edit-location">Location</label>
+                        <input
+                            id="profile-edit-location"
+                            name="location"
+                            type="text"
+                            maxlength="100"
+                            autocomplete="address-level2"
+                            aria-describedby="profile-edit-location-error"
+                        >
+                        <span
+                            class="field-error"
+                            id="profile-edit-location-error"
+                            aria-live="polite"
+                            hidden
+                        ></span>
+                    </div>
+                    <div class="profile-edit-field">
+                        <label for="profile-edit-education">Education</label>
+                        <input
+                            id="profile-edit-education"
+                            name="education"
+                            type="text"
+                            maxlength="120"
+                            aria-describedby="profile-edit-education-error"
+                        >
+                        <span
+                            class="field-error"
+                            id="profile-edit-education-error"
+                            aria-live="polite"
+                            hidden
+                        ></span>
+                    </div>
+                    <div class="profile-edit-field profile-edit-field--wide">
+                        <label for="profile-edit-work">Work</label>
+                        <input
+                            id="profile-edit-work"
+                            name="work"
+                            type="text"
+                            maxlength="120"
+                            aria-describedby="profile-edit-work-error"
+                        >
+                        <span
+                            class="field-error"
+                            id="profile-edit-work-error"
+                            aria-live="polite"
+                            hidden
+                        ></span>
+                    </div>
+                </div>
+
+                <section class="profile-photo-fields" aria-label="Profile photos">
+                    <div class="profile-photo-editor">
+                        <h3>Profile picture</h3>
+                        <div class="profile-photo-preview profile-photo-preview--avatar">
+                            <span id="profile-edit-avatar-placeholder">RA</span>
+                            <img
+                                id="profile-edit-avatar-preview"
+                                alt="Profile picture preview"
+                                hidden
+                            >
+                        </div>
+                        <label class="profile-file-label" for="profile-edit-avatar-file">
+                            Choose picture
+                        </label>
+                        <input
+                            class="profile-file-input"
+                            id="profile-edit-avatar-file"
+                            type="file"
+                            data-photo-type="avatar"
+                            accept="image/jpeg,image/png,image/webp"
+                            aria-describedby="profile-edit-avatar-error"
+                        >
+                        <span
+                            class="field-error"
+                            id="profile-edit-avatar-error"
+                            aria-live="polite"
+                            hidden
+                        ></span>
+                        <button
+                            class="profile-remove-photo"
+                            type="button"
+                            id="remove-profile-picture"
+                        >
+                            Remove picture
+                        </button>
+                    </div>
+                    <div class="profile-photo-editor">
+                        <h3>Cover photo</h3>
+                        <div class="profile-photo-preview profile-photo-preview--cover">
+                            <span id="profile-edit-cover-placeholder" hidden>
+                                Default cover photo
+                            </span>
+                            <img
+                                id="profile-edit-cover-preview"
+                                src="assets/images/social/story-waterfront.jpg"
+                                alt="Cover photo preview"
+                            >
+                        </div>
+                        <label class="profile-file-label" for="profile-edit-cover-file">
+                            Choose cover
+                        </label>
+                        <input
+                            class="profile-file-input"
+                            id="profile-edit-cover-file"
+                            type="file"
+                            data-photo-type="cover"
+                            accept="image/jpeg,image/png,image/webp"
+                            aria-describedby="profile-edit-cover-error"
+                        >
+                        <span
+                            class="field-error"
+                            id="profile-edit-cover-error"
+                            aria-live="polite"
+                            hidden
+                        ></span>
+                        <button
+                            class="profile-remove-photo"
+                            type="button"
+                            id="remove-cover-photo"
+                        >
+                            Use default cover
+                        </button>
+                    </div>
+                </section>
+
+                <footer class="profile-edit-actions">
+                    <button
+                        class="profile-edit-button profile-edit-button--secondary"
+                        type="button"
+                        id="cancel-profile-edit"
+                    >
+                        Cancel
+                    </button>
+                    <button
+                        class="profile-edit-button profile-edit-button--primary"
+                        type="submit"
+                        id="save-profile-edit"
+                    >
+                        Save changes
+                    </button>
+                </footer>
+            </form>
+        </dialog>
+
+        <div class="profile-content">
+            <aside class="profile-sidebar">
+                <section
+                    class="sidebar-card profile-info-card"
+                    id="profile-about"
+                    aria-labelledby="profile-about-title"
+                >
+                    <h2 class="sidebar-title" id="profile-about-title">About</h2>
+                    <p class="profile-about-copy" id="profile-about-copy">
+                        A little more connected, every day.
+                    </p>
+                    <dl class="profile-info-list">
+                        <div>
+                            <dt>Email</dt>
+                            <dd id="profile-email">Not available</dd>
+                        </div>
+                        <div>
+                            <dt>Account</dt>
+                            <dd>RajabSphere demo account</dd>
+                        </div>
+                        <div>
+                            <dt>Post audience</dt>
+                            <dd>Set separately on each post</dd>
+                        </div>
+                        <div>
+                            <dt>Location</dt>
+                            <dd id="profile-location">Not provided</dd>
+                        </div>
+                        <div>
+                            <dt>Education</dt>
+                            <dd id="profile-education">Not provided</dd>
+                        </div>
+                        <div>
+                            <dt>Work</dt>
+                            <dd id="profile-work">Not provided</dd>
+                        </div>
+                    </dl>
+                </section>
+
+                <section
+                    class="sidebar-card profile-info-card"
+                    id="profile-friends"
+                    aria-labelledby="profile-friends-title"
+                >
+                    <h2 class="sidebar-title" id="profile-friends-title">Friends</h2>
+                    <p class="profile-empty-copy">
+                        Friend connections are not modeled in this demo yet.
+                    </p>
+                </section>
+            </aside>
+
+            <div class="profile-main-column">
+                <section
+                    class="profile-posts-section"
+                    id="profile-posts"
+                    aria-labelledby="profile-posts-title"
+                >
+                    <header class="profile-section-heading">
+                        <h2 id="profile-posts-title">Posts</h2>
+                        <p>Your posts and shares</p>
+                    </header>
+                    <div class="profile-post-list" id="profile-post-list">
+                        <p class="sidebar-card profile-empty-copy" role="status">
+                            Loading your posts…
+                        </p>
+                    </div>
+                </section>
+
+                <section
+                    class="sidebar-card profile-photos-section"
+                    id="profile-photos"
+                    aria-labelledby="profile-photos-title"
+                >
+                    <header class="profile-section-heading">
+                        <h2 id="profile-photos-title">Photos</h2>
+                        <a href="#profile-top">Back to top</a>
+                    </header>
+                    <div class="profile-photo-grid" id="profile-photo-grid"></div>
+                    <p class="profile-empty-copy" id="profile-photos-empty" role="status">
+                        Photos from your posts will appear here.
+                    </p>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="home-photo-credit">
+        <p>Sample photography from <a href="https://www.pexels.com/license/">Pexels</a>.</p>
+    </footer>
+    <script src="js/profile-store.js" defer></script>
+    <script src="js/auth.js" defer></script>
+    <script src="js/post-store.js" defer></script>
+    <script src="js/profile.js" defer></script>
+    <script src="js/profile-editor.js" defer></script>
+</body>
+</html>
